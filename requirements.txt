@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+librosa
+numpy
+pydantic
+scipy
+soundfile
+scikit-learn
+# torch  <-- Commenting out torch to avoid 2GB download for a demo, unless explicitly needed. 
+# If user persists, uncomment it.
